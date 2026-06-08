@@ -1,2 +1,2 @@
-def greet():
-    print("Hello, User! Welcome to the Sample Project!")
+def greet(username):
+    print(f"Hello, {username}! Welcome to the Sample Project!")
